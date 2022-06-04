@@ -13,7 +13,7 @@ Welcome to the calendar wiki! Internal docs live here 👋
 These changes would be applicable to the `/lib/calendar-tests` and `/lib/developer` directories only.
 
 ## Bringing Main Up-To-Date Checklist
-1. Create a staging branch
+1. Branch off the anticipated release e.g `v004` and create a staging branch
 ```sh
 git checkout -b v004-main-staging
 ``` 
@@ -26,6 +26,22 @@ npm run prod:cleaninstall
 
 3. Test and send to `main`
 
+## Creating a primary Dev branch
+⚠️ for internal release prep only - not for regular MR's
+
+1. Branch off `main` with a version specific branch
+
+```sh
+git checkout -b v005
+```
+
+2. Run the following script from the root directory, this command will uninstall the version number used to import `@whilethiscompiles/calendar` and will install the development path.
+
+```sh
+npm run dev:cleaninstall
+``` 
+
+---
 
 ## How are we testing the SDK?
 
