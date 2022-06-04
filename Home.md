@@ -6,6 +6,12 @@ Welcome to the calendar wiki! Internal docs live here 👋
 - `main` - contains production code **Not accepting MRs**
 - `v003` - contains the latest developer code - **Branch off me!**
 
+**What's the difference?** 
+- The `main` branch is using the latest - `@whilethiscompiles/calendar@0.0.3` 
+- The `v003` branch is using relative pathing - `@whilethiscompiles/calendar@file:../calendar`
+
+These changes would be applicable to the `/lib/calendar-tests` and `/lib/developer` directories only. 
+
 ## How are we testing the SDK?
 
 With Mocha & Chia in the `/lib/calendar-tests/` directory. If we can observe the `@whilethiscompiles/calendar` package is being imported via relative pathing. This helps with testing what is currently up-to-date, but is not testing the deployed build. 
