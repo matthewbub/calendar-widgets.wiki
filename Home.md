@@ -10,7 +10,22 @@ Welcome to the calendar wiki! Internal docs live here 👋
 - The `main` branch is using the latest - `@whilethiscompiles/calendar@0.0.3` 
 - The `v004` branch is using relative pathing - `@whilethiscompiles/calendar@file:../calendar`
 
-These changes would be applicable to the `/lib/calendar-tests` and `/lib/developer` directories only. 
+These changes would be applicable to the `/lib/calendar-tests` and `/lib/developer` directories only.
+
+## Bringing Main Up-To-Date Checklist
+1. Create a staging branch
+```sh
+git checkout -b v004-main-staging
+``` 
+
+2. Run the following script from the root directory, this command will uninstall the relative paths used to import `@whilethiscompiles/calendar` and will install the latest version in prod. 
+
+```sh
+npm run prod:cleaninstall
+```
+
+3. Test and send to `main`
+
 
 ## How are we testing the SDK?
 
