@@ -2,6 +2,10 @@
 
 Welcome to the calendar wiki! Internal docs live here 👋 
 
+## Branching 
+- `main` - contains production code **Not accepting MRs**
+- `v003` - contains the latest developer code - **Branch off me!**
+
 ## How are we testing the SDK?
 
 With Mocha & Chia in the `/lib/calendar-tests/` directory. If we can observe the `@whilethiscompiles/calendar` package is being imported via relative pathing. This helps with testing what is currently up-to-date, but is not testing the deployed build. 
