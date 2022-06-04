@@ -4,11 +4,11 @@ Welcome to the calendar wiki! Internal docs live here 👋
 
 ## Branching 
 - `main` - contains production code **Not accepting MRs**
-- `v003` - contains the latest developer code - **Branch off me!**
+- `v004` - contains the latest developer code - **Branch off me!**
 
 **What's the difference?** 
 - The `main` branch is using the latest - `@whilethiscompiles/calendar@0.0.3` 
-- The `v003` branch is using relative pathing - `@whilethiscompiles/calendar@file:../calendar`
+- The `v004` branch is using relative pathing - `@whilethiscompiles/calendar@file:../calendar`
 
 These changes would be applicable to the `/lib/calendar-tests` and `/lib/developer` directories only. 
 
